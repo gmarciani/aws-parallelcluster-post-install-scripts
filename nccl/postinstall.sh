@@ -23,15 +23,15 @@ if [ ! -d "/opt/nccl-tests" ]; then
 fi
 
 # Install AWS OFI NCCL
-if [ ! -d "/opt/aws-ofi-nccl" ]; then
-  git clone -b ${AWS_OFI_NCCL_VERSION} --depth=1 https://github.com/aws/aws-ofi-nccl.git /opt/aws-ofi-nccl
-  cd /opt/aws-ofi-nccl
-  ./autogen.sh
-  ./configure --enable-platform-aws \
-            --with-libfabric=/opt/amazon/efa \
-            --with-mpi=/opt/amazon/openmpi \
-            --with-cuda=/usr/local/cuda \
-            --prefix=/opt/aws-ofi-nccl
-  make -j $(nproc)
-  make install
-fi
+#if [ ! -d "/opt/aws-ofi-nccl" ]; then
+#  git clone -b ${AWS_OFI_NCCL_VERSION} --depth=1 https://github.com/aws/aws-ofi-nccl.git /opt/aws-ofi-nccl
+#  cd /opt/aws-ofi-nccl
+#  ./autogen.sh
+#  ./configure --enable-platform-aws \
+#            --with-libfabric=/opt/amazon/efa \
+#            --with-mpi=/opt/amazon/openmpi \
+#            --with-cuda=/usr/local/cuda \
+#            --prefix=/opt/aws-ofi-nccl
+#  make -j $(nproc)
+#  make install
+#fi
